@@ -2,7 +2,7 @@
 
 Two things: where SimpleLootCouncil (SLC) keeps its loot history and what shape it has,
 and the file SLC provides, inside its own folder, for the wowaudit desktop client to write sim data into.
-Written for SLC 0.44.17 (saved-data schema 12). [`SLC_History_Sample.lua`](SLC_History_Sample.lua), next to this file, is a complete
+Written for SLC 1.3.1 (saved-data schema 17). [`SLC_History_Sample.lua`](SLC_History_Sample.lua), next to this file, is a complete
 example of every table described here.
 
 > **Read this first: SLC history is stored in two forms.** Unlike RCLootCouncil, which keeps
@@ -57,7 +57,7 @@ Keys that matter:
 | `historySnapshots` | the whole council as it stood when each item was awarded (every candidate's answer, roll, item level), keyed `"<runId>:<session>"`. Kept 60 days. Each value is a packed string (section 1a) or, from an older build, a plain table |
 
 The rest of the table, apart from `savedAt` above, is settings and can be ignored. `schemaVersion` is the
-saved-data migration number (currently 12; migrations 11 and 12 only reset and translate settings, so the history shapes below are the same as at 10).
+saved-data migration number (currently 17; migrations 11 to 17 only reset, rename or translate settings, so the history shapes below are the same as at 10).
 
 ### 1a. Packed data: the archive and snapshots
 
